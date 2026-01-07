@@ -1,0 +1,69 @@
+body{
+    font-family: Arial;
+    background-color:pink;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Input box */
+input{
+    padding: 10px;
+    width: 220px;
+    max-width: 90%;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Add button */
+button{
+    padding: 10px 14px;
+    background-color: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+/* Button hover effect */
+button:hover{
+    background-color: darkgreen;
+    transform: scale(1.05);
+}
+
+/* Task list */
+ul{
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+/* Task item */
+li{
+    background: white;
+    margin: 10px auto;
+    padding: 10px;
+    width: 260px;
+    max-width: 95%;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+/* Task hover effect */
+li:hover{
+    transform: scale(1.02);
+}
+
+/* Delete button */
+.delete{
+    color: red;
+    float: right;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Delete hover */
+.delete:hover{
+    color: darkred;
+}
